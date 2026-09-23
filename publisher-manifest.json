@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "315c5ee0ec1df365e4c5a277",
+  "owner": "erjwrgjj",
+  "repo": "page-3571129f5a88f149dae76138",
+  "title": "Freefly",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3571129f5a88f149dae76138",
+      "a": "Freefly",
+      "b": "2027官方最新地址导航",
+      "entity": "Freefly",
+      "brand": "Freefly",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "170afa0061c081a483e22f7b35604e513cf2f0d4937117e3d380940199f835e9",
+      "content": {
+        "primary_entity": "Freefly",
+        "keyword1": "Freefly",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，Freefly 提供基础版、旗舰版与团队版三档海外加速订阅，月付 ¥15 起，按年付更划算。基础版每月 100GB 流量、支持 3 台设备，适合个人轻度使用；旗舰版每月 300GB、支持 5 台设备，附带 IPLC 专线游戏加速优化与优先工单支持；团队版每月 1000GB、支持 20 台设备，提供 VIP 高带宽节点与企业定制路由。Freefly 客户端覆盖常见桌面与移动系统，可依设备文档导入订阅后直接使用。",
+          "AI_HERO_SUBTITLE": "Freefly 海外加速订阅",
+          "AI_HERO_INTRO": "Freefly 面向跨境访问、流媒体与游戏加速场景，提供按流量与设备数划分的三档订阅。月付灵活、年付节省，旗舰版与团队版在带宽、专线优化与支持响应上更侧重。选择适合自己设备数量与月流量需求的版本，再按客户端文档完成订阅即可。",
+          "AI_VISUAL_TITLE": "Freefly 订阅方案速览",
+          "AI_HIGHLIGHT_1": "三档订阅匹配不同设备数",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏加速优化",
+          "AI_HIGHLIGHT_3": "年付比月付节省约两个月费用",
+          "AI_FEATURES_TITLE": "Freefly 订阅特点",
+          "AI_FEATURES_INTRO": "从流量、设备数与订阅周期三个角度了解 Freefly，能更快找到合适版本。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选版本",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/3 台、旗舰版 300GB/5 台、团队版 1000GB/20 台，可按实际需求对应选择。",
+          "AI_FEATURE_TITLE_2": "年付更省订阅开支",
+          "AI_FEATURE_TEXT_2": "基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，相当于以十个月价格使用十二个月。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活调整",
+          "AI_FEATURE_TEXT_3": "先按月付体验，确认线路与速度合适后，再切换年付锁定更低月均成本。",
+          "AI_PLANS_TITLE": "Freefly 套餐对比",
+          "AI_PLANS_INTRO": "基础版适合个人轻度浏览，旗舰版适合多设备流媒体与游戏，团队版适合多人共享高带宽。",
+          "AI_CLIENTS_TITLE": "Freefly 客户端选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择对应 Freefly 客户端，桌面与移动端分别下载后导入订阅链接即可。",
+          "AI_GUIDE_TITLE": "Freefly 使用步骤",
+          "AI_GUIDE_INTRO": "确认需求、核对适配、导入订阅，三步开始使用 Freefly。",
+          "AI_STEP_TITLE_1": "确定订阅版本",
+          "AI_STEP_TEXT_1": "统计常用设备数与月流量，在基础版、旗舰版、团队版中挑选匹配的一档。",
+          "AI_STEP_TITLE_2": "核对设备适配",
+          "AI_STEP_TEXT_2": "查看所用系统是否在 Freefly 客户端支持列表内，确认后可同时登录的设备数量。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_STEP_TEXT_3": "按对应客户端文档添加订阅链接，保存后选择节点即可连接使用。",
+          "AI_CLOSING_TITLE": "选对 Freefly 版本",
+          "AI_CLOSING_TEXT": "根据设备数量和月流量确定版本，按年付订阅更省。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。按日常浏览与视频用量选择，流量消耗较快可考虑旗舰版。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台同时在线。设备较多时选择团队版更合适。",
+          "AI_FAQ_ANSWER_3": "可以。基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，相比月付更划算。",
+          "AI_FAQ_ANSWER_4": "Clash、Shadowrocket、V2Ray、Sing-box 等客户端均支持导入 Freefly 订阅，按设备系统选择对应版本即可。",
+          "AI_FAQ_ANSWER_5": "基础版与旗舰版适合个人使用，团队版支持企业定制路由与专属客户经理，适合多人团队协作。",
+          "AI_FAQ_QUESTION_1": "Freefly 各档套餐的流量分别是多少？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "Freefly 支持年付吗？价格如何？",
+          "AI_FAQ_QUESTION_4": "Freefly 订阅支持哪些客户端？",
+          "AI_FAQ_QUESTION_5": "团队版相比个人套餐有什么区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "13952025511.cn",
+    "host": "13952025511.cn"
+  },
+  "file_hashes": {
+    "index.html": "6d323e53bcec8f0c3c74cb53e089d820ae6646506ee450fa6319818a14dadc0e",
+    "sitemap.xml": "9ba4a994afa85e2ec606be07cf8ae7d293c940a4fcf56f0c30f86d13ed13a04e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4956f817f4852d00aef77ae7bacc31d9d8c7d125e1fbfe16da160cd62f7747b6",
+    "robots.txt": "1db640080ca61b80c4ce38ac728dfb13bb5b01f3d2c4bffbd5aae7821ed72cfc",
+    "04b7b5eebaac807fef953f65e4d444b0.txt": "58b454c8e08e8c130dc0eb12f823833dc40488fe47d06bc19a99203543a4a4d5"
+  },
+  "revision": "03bf8b8e29c482ec9956d01044ed923721a4bbcce45c9f72d7b1ca3aab404cc3"
+}
